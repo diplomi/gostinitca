@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гостиный Дом — гостиница в Пятигорске</title>
+  <meta name="description" content="Современный сайт-визитка гостиницы «Гостиный Дом» в Пятигорске. Уютные номера, Wi-Fi, трансфер, ресторан и сауна.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-frame" aria-hidden="true"></div>
+  <header class="header">
+    <div class="menu-backdrop" id="menuBackdrop" aria-hidden="true"></div>
+    <div class="container nav">
+      <a class="logo" href="#top"><span class="logo-mark"></span>Гостиный Дом</a>
+      <nav id="main-menu" class="menu" aria-label="Основная навигация">
+        <a href="#about">О гостинице</a>
+        <a href="#services">Услуги</a>
+        <a href="#rooms">Номера</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#location">Расположение</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="nav-end">
+        <div class="nav-actions">
+          <a class="btn btn-small" href="tel:+79283733154">Забронировать</a>
+        </div>
+        <button type="button" class="burger" id="menuToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-menu">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" data-animate>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="badge">Пятигорск · Бештаугорское шоссе, 7</p>
+          <h1>Уютная гостиница <em>«Гостиный Дом»</em> для отдыха и командировок</h1>
+          <p class="lead">
+            Комфортные номера, бесплатный Wi-Fi, трансфер, ресторан и сауна.
+            Удобное расположение рядом с горой Бештау и основными достопримечательностями города.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#contacts">Связаться с нами</a>
+            <a class="btn btn-ghost" href="#services">Посмотреть услуги</a>
+          </div>
+          <div class="metrics">
+            <article>
+              <p class="metric-value">9</p>
+              <p class="metric-label">номеров</p>
+            </article>
+            <article>
+              <p class="metric-value">от 1 378 ₽</p>
+              <p class="metric-label">за ночь</p>
+            </article>
+            <article>
+              <p class="metric-value">3.9/5</p>
+              <p class="metric-label">оценка гостей</p>
+            </article>
+          </div>
+        </div>
+        <div class="hero-card" data-animate>
+          <p class="kicker">Гостеприимство</p>
+          <h2>Почему выбирают нас</h2>
+          <ul>
+            <li>Круглосуточная стойка регистрации</li>
+            <li>Семейные и звукоизолированные номера</li>
+            <li>Трансфер от/до аэропорта</li>
+            <li>Барбекю-зона и ресторан на территории</li>
+            <li>Можно с домашними животными</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section" data-animate>
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">История места</p>
+          <h2>О гостинице</h2>
+        </header>
+        <p>
+          «Гостиный Дом» расположен в Пятигорске и предлагает все необходимое для комфортного проживания:
+          кондиционирование, отопление, обслуживание номеров, прачечную и парковку.
+          До ключевых мест города — музея М. Ю. Лермонтова, Спасского собора и Лермонтовской галереи — около 3–5 км.
+        </p>
+      </div>
+    </section>
+
+    <section id="services" class="section section-alt" data-animate>
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Для вашего комфорта</p>
+          <h2>Услуги и удобства</h2>
+        </header>
+        <div class="cards">
+          <article class="card" data-animate>
+            <span class="card-index" aria-hidden="true">01</span>
+            <h3>Проживание</h3>
+            <p>Номера для некурящих, семейные номера, люкс для новобрачных, обслуживание номеров.</p>
+          </article>
+          <article class="card" data-animate>
+            <span class="card-index" aria-hidden="true">02</span>
+            <h3>Питание</h3>
+            <p>Ресторан, бар, завтрак в номер, упакованные завтраки и обеды.</p>
+          </article>
+          <article class="card" data-animate>
+            <span class="card-index" aria-hidden="true">03</span>
+            <h3>Комфорт</h3>
+            <p>Бесплатный Wi-Fi, кондиционер, отопление, круглосуточная регистрация, лифт.</p>
+          </article>
+          <article class="card" data-animate>
+            <span class="card-index" aria-hidden="true">04</span>
+            <h3>Дополнительно</h3>
+            <p>Трансфер, прачечная, парковка, зона барбекю, сауна, размещение с питомцами.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="rooms" class="section" data-animate>
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Размещение</p>
+          <h2>Номера в гостинице</h2>
+        </header>
+        <div class="rooms-actions" data-animate>
+          <button type="button" class="btn btn-rooms" id="openRoomsModal">Выбрать номер</button>
+        </div>
+        <div class="rooms-grid">
+          <article class="room-card" data-animate data-room-index="0">
+            <img src="images/room-standart.jpg" alt="Стандартный номер в гостинице Гостиный Дом" loading="lazy">
+            <div class="room-info">
+              <h3>Стандарт</h3>
+              <p>Уютный номер для 1–2 гостей: двуспальная кровать, кондиционер, Wi-Fi, ванная комната.</p>
+              <button type="button" class="room-open-btn" data-open-room="0">Подробнее</button>
+            </div>
+          </article>
+          <article class="room-card" data-animate data-room-index="1">
+            <img src="images/room-comfort.jpg" alt="Номер комфорт в гостинице Гостиный Дом" loading="lazy">
+            <div class="room-info">
+              <h3>Комфорт</h3>
+              <p>Просторный номер с рабочей зоной и улучшенной мебелью. Отлично подходит для командировок.</p>
+              <button type="button" class="room-open-btn" data-open-room="1">Подробнее</button>
+            </div>
+          </article>
+          <article class="room-card" data-animate data-room-index="2">
+            <img src="images/room-family.jpg" alt="Семейный номер в гостинице Гостиный Дом" loading="lazy">
+            <div class="room-info">
+              <h3>Семейный</h3>
+              <p>Большой номер для отдыха с семьей: несколько спальных мест, удобная планировка и спокойная атмосфера.</p>
+              <button type="button" class="room-open-btn" data-open-room="2">Подробнее</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section section-reviews" data-animate>
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Мнение гостей</p>
+          <h2>Отзывы</h2>
+        </header>
+        <div class="reviews-grid">
+          <article class="review-card" data-animate>
+            <span class="review-quote" aria-hidden="true">“</span>
+            <p class="review-text">Удобно для поездки по работе: быстрый заезд, тихий номер и стабильный Wi-Fi.</p>
+            <p class="review-author">Александр, командировка</p>
+          </article>
+          <article class="review-card" data-animate>
+            <span class="review-quote" aria-hidden="true">“</span>
+            <p class="review-text">Понравилось расположение и вежливый персонал. До центра можно доехать за 10–15 минут.</p>
+            <p class="review-author">Марина, семейный отдых</p>
+          </article>
+          <article class="review-card" data-animate>
+            <span class="review-quote" aria-hidden="true">“</span>
+            <p class="review-text">Хороший вариант на пару ночей: парковка, ресторан и все базовые удобства на месте.</p>
+            <p class="review-author">Игорь, путешествие на авто</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="location" class="section" data-animate>
+      <div class="container location">
+        <div class="location-copy">
+          <header class="section-head">
+            <p class="kicker">Как нас найти</p>
+            <h2>Расположение</h2>
+          </header>
+          <p><strong>Адрес:</strong> Бештаугорское шоссе, 7, Пятигорск, Ставропольский край</p>
+          <p><strong>До центра:</strong> около 3.2 км</p>
+          <p><strong>Рядом:</strong> Музей-заповедник М. Ю. Лермонтова, Спасский собор, Михайловский храм</p>
+        </div>
+        <div class="map-wrap map-frame">
+          <iframe
+            src="https://yandex.com/map-widget/v1/?ll=43.035031%2C44.059269&mode=poi&poi%5Bpoint%5D=43.034950%2C44.059210&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D1258252928&utm_medium=mapframe&utm_source=maps&z=19.6"
+            width="560"
+            height="400"
+            frameborder="1"
+            allowfullscreen="false"
+            title="Яндекс карта: Гостиный дом">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="kicker footer-kicker">Связь и бронирование</p>
+        <h2 class="footer-title">Гостиный Дом</h2>
+        <p class="footer-tagline">Гостиница в Пятигорске для спокойного и комфортного отдыха.</p>
+      </div>
+      <div class="footer-contacts">
+        <p><span class="contact-label">Адрес</span> Бештаугорское шоссе, 7</p>
+        <p><span class="contact-label">Город</span> Пятигорск</p>
+        <p><span class="contact-label">Телефон</span> <a class="footer-phone" href="tel:+79283733154">+7 928 373-31-54</a></p>
+        <a class="btn btn-footer" href="tel:+79283733154">Забронировать звонок</a>
+      </div>
+    </div>
+  </footer>
+  <div class="modal" id="roomsModal" aria-hidden="true">
+    <div class="modal-backdrop" id="roomsModalBackdrop"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="roomsModalTitle">
+      <button type="button" class="modal-close" id="closeRoomsModal" aria-label="Закрыть окно">×</button>
+      <p class="kicker">Бронирование</p>
+      <h2 id="roomsModalTitle">Выбрать номер</h2>
+      <div class="modal-slider">
+        <button type="button" class="modal-nav modal-prev" id="modalPrev" aria-label="Предыдущий номер">‹</button>
+        <article class="modal-room is-active" data-modal-room="0">
+          <img src="images/room-standart.jpg" alt="Стандартный номер">
+          <div>
+            <h3>Стандарт</h3>
+            <p>от 1 378 ₽ / ночь</p>
+            <p>Для 1–2 гостей, уютный интерьер, Wi-Fi и кондиционер.</p>
+          </div>
+        </article>
+        <article class="modal-room" data-modal-room="1">
+          <img src="images/room-comfort.jpg" alt="Номер комфорт">
+          <div>
+            <h3>Комфорт</h3>
+            <p>от 2 150 ₽ / ночь</p>
+            <p>Просторный номер с рабочей зоной и улучшенной комплектацией.</p>
+          </div>
+        </article>
+        <article class="modal-room" data-modal-room="2">
+          <img src="images/room-family.jpg" alt="Семейный номер">
+          <div>
+            <h3>Семейный</h3>
+            <p>от 2 950 ₽ / ночь</p>
+            <p>Удобный вариант для семьи: больше места и несколько спальных мест.</p>
+          </div>
+        </article>
+        <button type="button" class="modal-nav modal-next" id="modalNext" aria-label="Следующий номер">›</button>
+      </div>
+      <p class="modal-counter" id="modalCounter">1 / 3</p>
+      <a class="btn" href="tel:+79283733154">Забронировать по телефону</a>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var animated = document.querySelectorAll("[data-animate]");
+      var observer = new IntersectionObserver(function (entries, obs) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+
+      animated.forEach(function (item) {
+        observer.observe(item);
+      });
+    })();
+    (function () {
+      var body = document.body;
+      var header = document.querySelector(".header");
+      var toggleBtn = document.getElementById("menuToggle");
+      var backdrop = document.getElementById("menuBackdrop");
+      var nav = document.getElementById("main-menu");
+      if (!toggleBtn || !backdrop || !nav) return;
+
+      function setOpen(open) {
+        body.classList.toggle("menu-open", open);
+        if (header) header.classList.toggle("nav-is-open", open);
+        backdrop.setAttribute("aria-hidden", open ? "false" : "true");
+        toggleBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        toggleBtn.setAttribute("aria-label", open ? "Закрыть меню" : "Открыть меню");
+      }
+
+      function closeMenu() {
+        setOpen(false);
+      }
+
+      function openMenu() {
+        setOpen(true);
+      }
+
+      toggleBtn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        if (body.classList.contains("menu-open")) closeMenu(); else openMenu();
+      });
+
+      backdrop.addEventListener("click", closeMenu);
+
+      document.addEventListener("click", function (e) {
+        if (!body.classList.contains("menu-open")) return;
+        var t = e.target;
+        if (toggleBtn.contains(t) || nav.contains(t)) return;
+        closeMenu();
+      });
+
+      nav.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+      });
+
+      window.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && body.classList.contains("menu-open")) closeMenu();
+      });
+
+      window.addEventListener("resize", function () {
+        if (window.matchMedia("(min-width: 901px)").matches && body.classList.contains("menu-open")) {
+          closeMenu();
+        }
+      });
+    })();
+    (function () {
+      var body = document.body;
+      var modal = document.getElementById("roomsModal");
+      var openBtn = document.getElementById("openRoomsModal");
+      var closeBtn = document.getElementById("closeRoomsModal");
+      var backdrop = document.getElementById("roomsModalBackdrop");
+      var openRoomBtns = document.querySelectorAll("[data-open-room]");
+      var slides = modal ? modal.querySelectorAll("[data-modal-room]") : [];
+      var prevBtn = document.getElementById("modalPrev");
+      var nextBtn = document.getElementById("modalNext");
+      var counter = document.getElementById("modalCounter");
+      if (!modal || !openBtn || !closeBtn || !backdrop || !slides.length) return;
+
+      var currentSlide = 0;
+
+      function renderSlide() {
+        slides.forEach(function (slide, index) {
+          slide.classList.toggle("is-active", index === currentSlide);
+        });
+        if (counter) counter.textContent = (currentSlide + 1) + " / " + slides.length;
+      }
+
+      function openModal(index) {
+        if (typeof index === "number") currentSlide = index;
+        renderSlide();
+        modal.classList.add("is-open");
+        modal.setAttribute("aria-hidden", "false");
+        body.classList.add("modal-open");
+      }
+
+      function closeModal() {
+        modal.classList.remove("is-open");
+        modal.setAttribute("aria-hidden", "true");
+        body.classList.remove("modal-open");
+      }
+
+      function nextSlide() {
+        currentSlide = (currentSlide + 1) % slides.length;
+        renderSlide();
+      }
+
+      function prevSlide() {
+        currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+        renderSlide();
+      }
+
+      openBtn.addEventListener("click", function () { openModal(0); });
+      openRoomBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          openModal(Number(btn.getAttribute("data-open-room")) || 0);
+        });
+      });
+      closeBtn.addEventListener("click", closeModal);
+      backdrop.addEventListener("click", closeModal);
+      if (nextBtn) nextBtn.addEventListener("click", nextSlide);
+      if (prevBtn) prevBtn.addEventListener("click", prevSlide);
+      window.addEventListener("keydown", function (e) {
+        if (!modal.classList.contains("is-open")) return;
+        if (e.key === "Escape") closeModal();
+        if (e.key === "ArrowRight") nextSlide();
+        if (e.key === "ArrowLeft") prevSlide();
+      });
+    })();
+  </script>
+</body>
+</html>
